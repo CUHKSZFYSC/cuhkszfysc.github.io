@@ -5,6 +5,7 @@ school: sds
 region: us
 date: 2026-05-27
 degree: PhD
+year: 26
 ---
 
 # 以直博为目标，应该怎样做科研(生物统计，计算生物)
