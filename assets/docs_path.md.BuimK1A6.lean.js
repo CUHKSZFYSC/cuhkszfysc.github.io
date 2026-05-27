@@ -1,0 +1,1 @@
+import{_ as t,I as l,f as a,i as d}from"./chunks/framework.B4dpc0cH.js";const h=JSON.parse('{"title":"路径格式","description":"","frontmatter":{},"headers":[],"relativePath":"docs/path.md","filePath":"docs/path.md"}'),o={name:"docs/path.md"};function c(i,e,n,s,r,p){return l(),a("div",null,[...e[0]||(e[0]=[d("",31)])])}const m=t(o,[["render",c]]);export{h as __pageData,m as default};
