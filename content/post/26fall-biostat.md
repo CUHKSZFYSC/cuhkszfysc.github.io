@@ -1,7 +1,8 @@
 ---
-type: experience
+type: grad
 author: 孔垂汉
 school: sds
+region: us
 date: 2026-05-27
 degree: PhD
 ---
